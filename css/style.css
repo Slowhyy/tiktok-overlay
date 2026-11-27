@@ -56,12 +56,6 @@ body {
     width: var(--card-width);
     padding: var(--card-padding);
 
-    background: var(--background);
-
-    border: 1px solid var(--border-color);
-    border-radius: var(--card-radius);
-
-    box-shadow: 0 0 20px rgba(0, 229, 255, 0.12);
 }
 
 
@@ -72,24 +66,15 @@ body {
 .card-header {
     display: flex;
     align-items: center;
-    gap: 9px;
+    gap: 5px;
 }
 
-.status-dot {
-    width: 8px;
-    height: 8px;
-
-    background: var(--primary);
-    border-radius: 50%;
-
-    box-shadow: 0 0 10px var(--primary);
-}
 
 .label {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 2px;
-    color: var(--primary);
+    margin-left: 65px;
 }
 
 
@@ -99,6 +84,7 @@ body {
 
 .follower-number {
     margin-top: 12px;
+    margin-left: 30px;
 
     font-size: 38px;
     font-weight: 800;
